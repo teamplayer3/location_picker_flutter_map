@@ -1,6 +1,6 @@
 // ignore_for_file: avoid_print
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:location_picker_flutter_map/location_picker_flutter_map.dart';
 
 void main() => runApp(const MyApp());
@@ -27,6 +27,7 @@ class MyApp extends StatelessWidget {
           mapLanguage: 'en',
           onError: (e) => print(e),
           selectLocationButtonLeadingIcon: const Icon(Icons.check),
+          userAgent: 'MyApp/1.0.0 (contact@m_code.com)',
           onPicked: (pickedData) {
             print(pickedData.latLong.latitude);
             print(pickedData.latLong.longitude);
